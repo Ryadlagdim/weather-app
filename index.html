@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Now</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Weather Now</h1>
+    <form id="search-form">
+      <input id="city-input" placeholder="Enter a city (e.g. Rabat)" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <p id="status"></p>
+
+    <section id="current" class="card hidden">
+      <h2 id="place"></h2>
+      <div class="now">
+        <span id="icon"></span>
+        <div>
+          <div id="temp"></div>
+          <div id="desc"></div>
+        </div>
+      </div>
+      <div id="details"></div>
+      <h3>Next days</h3>
+      <div id="days"></div>
+    </section>
+
+    <footer>Data: <a href="https://open-meteo.com/">Open-Meteo</a> (free, no API key)</footer>
+  </main>
+
+  <script src="src/weatherCodes.js"></script>
+  <script src="src/weatherApi.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
