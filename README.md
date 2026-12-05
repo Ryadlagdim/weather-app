@@ -2,6 +2,10 @@
 
 A weather app in vanilla JavaScript. Type any city to get current conditions and a 5-day forecast. Uses the free [Open-Meteo](https://open-meteo.com/) API: no API key, no sign-up.
 
+## Screenshots
+
+![Forecast for Rabat](screenshots/app.png)
+
 ## Features
 
 - City search with geocoding (handles unknown cities gracefully)
