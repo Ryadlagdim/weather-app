@@ -34,7 +34,7 @@
     for (const [k, v] of items) {
       const div = document.createElement("div");
       div.className = "detail";
-      div.innerHTML = `<span>${v}</span><small>${k}</small>`;
+      div.innerHTML = `<span>${String(v).replace(/[<>&]/g, "")}</span><small>${k}</small>`;
       el.details.appendChild(div);
     }
   }
