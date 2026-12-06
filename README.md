@@ -1,5 +1,7 @@
 # Weather Now
 
+**Live demo:** [https://ryadlagdim.github.io/weather-app/](https://ryadlagdim.github.io/weather-app/)
+
 A weather app in vanilla JavaScript. Type any city to get current conditions and a 5-day forecast. Uses the free [Open-Meteo](https://open-meteo.com/) API: no API key, no sign-up.
 
 ## Screenshots

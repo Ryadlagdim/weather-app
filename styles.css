@@ -45,3 +45,20 @@ footer a { color:var(--accent); }
 .place-row { display:flex; justify-content:space-between; align-items:center; gap:10px; }
 .place-row h2 { margin:0; }
 #fav-btn { color:var(--accent); }
+
+/* Theme: glassmorphism */
+:root { --bg:#2b5cff; --card:rgba(255,255,255,.14); --text:#ffffff; --muted:rgba(255,255,255,.75); --accent:#ffffff; --danger:#ffd1d1; }
+body { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-weight:300; background:radial-gradient(circle at 15% 10%, #ff8fd0 0, transparent 40%), radial-gradient(circle at 85% 20%, #5ee7ff 0, transparent 45%), linear-gradient(160deg,#3a2fd6,#1e8fff 60%,#6fd3ff); background-attachment:fixed; }
+h1 { font-weight:200; font-size:40px; letter-spacing:.02em; }
+input { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.4); border-radius:999px; color:#fff; backdrop-filter:blur(12px); }
+input::placeholder { color:rgba(255,255,255,.7); }
+button { background:rgba(255,255,255,.9); color:#1b3bb3; border-radius:999px; }
+.card { background:rgba(255,255,255,.16); backdrop-filter:blur(22px) saturate(160%); -webkit-backdrop-filter:blur(22px) saturate(160%); border:1px solid rgba(255,255,255,.35); border-radius:28px; box-shadow:0 20px 50px rgba(20,20,90,.35); }
+.detail, .day { background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.25); border-radius:18px; }
+#temp { font-weight:200; font-size:64px; }
+h2 { color:#fff; font-weight:400; }
+.chip { background:rgba(255,255,255,.2); color:#fff; border:1px solid rgba(255,255,255,.35); }
+.chip:hover { background:rgba(255,255,255,.35); }
+#unit-toggle { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.4); color:#fff; }
+#fav-btn { background:transparent; color:#fff; } footer a { color:#fff; }
+#status { color:#fff; }
