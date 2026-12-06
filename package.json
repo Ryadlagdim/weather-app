@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A weather app in vanilla JavaScript using the free Open-Meteo API.",
   "scripts": {
-    "test": "node tests/api.test.js"
+    "test": "node tests/prefs.test.js && node tests/api.test.js"
   },
   "license": "MIT"
 }

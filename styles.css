@@ -36,3 +36,12 @@ h3 { margin:18px 0 10px; }
 .day small { color:var(--muted); display:block; margin-top:4px; }
 footer { margin-top:26px; color:var(--muted); font-size:13px; }
 footer a { color:var(--accent); }
+
+.controls { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:12px; flex-wrap:wrap; }
+#favorites { display:flex; gap:8px; flex-wrap:wrap; }
+.chip { background:#232a48; color:var(--text); padding:6px 12px; border-radius:999px; font-weight:600; }
+.chip:hover { background:#2d3560; }
+#unit-toggle { border:1px solid #2a3050; color:var(--text); min-width:52px; }
+.place-row { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.place-row h2 { margin:0; }
+#fav-btn { color:var(--accent); }

@@ -14,10 +14,14 @@
       <input id="city-input" placeholder="Enter a city (e.g. Rabat)" autocomplete="off">
       <button type="submit">Search</button>
     </form>
+    <div class="controls">
+      <div id="favorites" aria-label="Favorite cities"></div>
+      <button type="button" id="unit-toggle" class="ghost" aria-label="Switch units">°C</button>
+    </div>
     <p id="status"></p>
 
     <section id="current" class="card hidden">
-      <h2 id="place"></h2>
+      <div class="place-row"><h2 id="place"></h2><button type="button" id="fav-btn" class="ghost" aria-label="Save as favorite">☆ Save</button></div>
       <div class="now">
         <span id="icon"></span>
         <div>
@@ -35,6 +39,7 @@
 
   <script src="src/weatherCodes.js"></script>
   <script src="src/weatherApi.js"></script>
+  <script src="src/prefs.js"></script>
   <script src="src/app.js"></script>
 </body>
 </html>
