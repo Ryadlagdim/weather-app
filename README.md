@@ -8,6 +8,10 @@ A weather app in vanilla JavaScript. Type any city to get current conditions and
 
 ![Forecast for Rabat](screenshots/app.png)
 
+Responsive from 375px phones to wide desktops:
+
+<img src="screenshots/mobile.png" alt="Mobile view" width="260">
+
 ## Features
 
 - Switch between °C / km/h and °F / mph (remembered)

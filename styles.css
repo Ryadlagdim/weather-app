@@ -62,3 +62,12 @@ h2 { color:#fff; font-weight:400; }
 #unit-toggle { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.4); color:#fff; }
 #fav-btn { background:transparent; color:#fff; } footer a { color:#fff; }
 #status { color:#fff; }
+
+/* Responsive */
+button, input { min-height:44px; font-size:16px; }
+#search-form { display:flex; gap:8px; }
+#search-form input { flex:1; min-width:0; }
+.chip, #fav-btn, #unit-toggle { min-height:40px; }
+footer a { display:inline-block; padding:8px 0; }
+@media (max-width:480px) { h1 { font-size:32px; } #temp { font-size:52px; } .card { padding:18px; border-radius:22px; } .controls { justify-content:flex-start; } }
+@media (min-width:900px) { .card { width:min(680px,92vw); } }
